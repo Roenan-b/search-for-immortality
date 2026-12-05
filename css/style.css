@@ -244,7 +244,7 @@ figcaption { font-size: .78rem; line-height: 1.45; margin-top: .6rem; opacity: .
 @media (min-width: 700px) { .defs { grid-template-columns: 1fr 1fr; } .defs > div + div { border-left: 1px solid var(--steel-light); padding-left: 1.5rem; } }
 .defs > div { padding: 1.2rem 1.5rem 0 0; }
 .defs dt { font-family: var(--mono); font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; margin-bottom: .8rem; }
-.defs dd { margin: 0; }
+.defs dd { margin: 0; font-family: var(--display); font-size: 1.35rem; line-height: 1.3; font-weight: 500; }
 .act2 p, .access p { font-family: var(--sans); }
 
 /* ---------- 6. Copy problem ---------- */
