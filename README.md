@@ -1,4 +1,4 @@
-# The Search for Immortality: From Gilgamesh to Digital Salvation
+# A Search for Immortality: From Gilgamesh to Digital Salvation
 
 A single-page scrolling site for the PAH 160D2 Applied Project (University of Arizona, Fall 2026). It is plain HTML, CSS, and JavaScript with no build step and no dependencies.
 

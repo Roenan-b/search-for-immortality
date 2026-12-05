@@ -228,8 +228,8 @@ figcaption { font-size: .78rem; line-height: 1.45; margin-top: .6rem; opacity: .
 
 .timeline.is-horizontal { padding: 0; height: var(--tl-height, 300vh); }
 .timeline.is-horizontal .tl-pin { position: sticky; top: 0; height: 100vh; overflow: hidden; display: flex; flex-direction: column; justify-content: center; padding-top: 50px; }
-.timeline.is-horizontal .tl-track { display: flex; max-width: none; margin: 4rem 0 0; padding-inline: max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter))); gap: 0; border-top: 1px solid rgba(38,25,15,.35); transform: translateX(calc(var(--tl-x, 0) * -1px)); will-change: transform; }
-.timeline.is-horizontal .tl-item { flex: 0 0 340px; border-left: 0; padding: 2rem 3rem 0 0; }
+.timeline.is-horizontal .tl-track { display: flex; width: max-content; max-width: none; margin: 4rem 0 0; padding-inline: max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter))); gap: 0; border-top: 1px solid rgba(38,25,15,.35); transform: translateX(calc(var(--tl-x, 0) * -1px)); will-change: transform; }
+.timeline.is-horizontal .tl-item { flex: none; width: 340px; border-left: 0; padding: 2rem 3rem 0 0; }
 .timeline.is-horizontal .tl-item::before { left: 0; top: -5px; }
 
 /* ---------- 5. Act II ---------- */
