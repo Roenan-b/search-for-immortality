@@ -179,8 +179,9 @@ figcaption { font-size: .78rem; line-height: 1.45; margin-top: .6rem; opacity: .
 @media (min-width: 900px) {
   .js .scrolly { display: grid; grid-template-columns: 6fr 5fr; gap: 5rem; }
   .js .stage { display: block; position: sticky; top: 90px; height: calc(100vh - 140px); }
-  .js .stage figure { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; opacity: 0; transition: opacity .8s ease; }
-  .js .stage figure.is-active { opacity: 1; }
+  /* Sequential fade: the outgoing figure (image + caption) is fully gone before the incoming one starts, so two captions never overlap. */
+  .js .stage figure { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; opacity: 0; transition: opacity .35s ease; }
+  .js .stage figure.is-active { opacity: 1; transition: opacity .45s ease .35s; }
   .js .stage img { max-height: calc(100vh - 260px); width: auto; max-width: 100%; object-fit: contain; border: 1px solid rgba(224,173,104,.25); }
   .js .stage figcaption a { color: var(--ochre); }
   .js .step { min-height: 80vh; display: flex; flex-direction: column; justify-content: center; margin: 0; opacity: .35; transition: opacity .5s; }
