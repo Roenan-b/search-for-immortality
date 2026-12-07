@@ -81,6 +81,7 @@
   const tablet = $('.tablet');
   const hero = $('.hero');
   const journey = $('.journey');
+  const journeySvg = $('svg', journey);
   let ticking = false;
   const onScroll = () => {
     ticking = false;
@@ -90,9 +91,9 @@
     // hero: wedges resolve to binary over roughly half the hero of scrolling
     tablet.style.setProperty('--p', Math.min(1, scrollY / (hero.offsetHeight * 0.55)).toFixed(3));
     if (tl.classList.contains('is-horizontal')) tl.style.setProperty('--tl-x', (through(tl) * tlMax).toFixed(1));
-    // hero's journey: draw both rings as the figure crosses the viewport
-    const r = journey.getBoundingClientRect();
-    const t = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight + r.height * 0.4)));
+    // hero's journey: rings start drawing as the diagram enters and finish once it is fully on screen (bottom at 70% of the viewport)
+    const r = journeySvg.getBoundingClientRect();
+    const t = Math.min(1, Math.max(0, (innerHeight - r.top) / (r.height + innerHeight * 0.3)));
     journey.style.setProperty('--draw-outer', t.toFixed(3));
     journey.style.setProperty('--draw-inner', (t * 0.48).toFixed(3));
   };
